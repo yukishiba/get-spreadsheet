@@ -21,6 +21,9 @@
   "author": "yukishiba",
   "license": "MIT",
   "dependencies": {
-    "googleapis": "^84.0.0"
+    "googleapis": "^191.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
   }
 }
